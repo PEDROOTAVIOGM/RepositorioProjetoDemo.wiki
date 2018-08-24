@@ -1,0 +1,1 @@
+Este documento visa apresentar as regras de negócio do sistema Xyx
